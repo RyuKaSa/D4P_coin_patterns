@@ -7,8 +7,8 @@
 | Check | Status |
 |---|---|
 | 1. Lean kernel | Passed (Lean 4.29.0, standard axioms only) |
-| 2. Statement fidelity (Claude, AI) | Light check: passed |
-| 3. Human review (RyuKaSa) | Not yet |
+| 2. Statement fidelity (Claude, AI) | Passed (two reviews) |
+| 3. Human review (RyuKaSa) | Not done (left to the second AI review) |
 | Novelty | Prior proof found after (Nistal, 2026-11-27, Lean) |
 
 - [problem.md](problem.md): the problem
